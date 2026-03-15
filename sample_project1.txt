@@ -1,0 +1,19 @@
+i would like to try this out on a sample project.  Lets call it    
+  sample1 and create a directory called sample1 to put all the files  
+  with it.                                                            
+  In this project i would like to create a simple agentic system      
+  that does math operations (add and multiply).  The agentic          
+  workflow is to be built using langgraph with a tool for add and a   
+  tool for multiply.  The agentic workflow will use an open source    
+  model.  As a default, use the qwen2.5:latest model in ollama.       
+  The llm model and (thus the ChatOllama object) should be declared   
+  in a separate python file.  All of the source should be placed in   
+  an src directory.  Any configuration should be placed in a config   
+  directory.  And I would like to be able to run this in wsl, so      
+  also create a script directory that allows me to run bash scripts   
+  to install all dependencies  to run.   Use uv to run        
+  everything.  Lets try this out with the CLAUDE.md file.  I will     
+  give you 10 minutes to work on this (I am going to get a cup of     
+  coffee), so do not prompt me until the 10 minutes are up.  Lets     
+  see what you come up with!                                          
+────────────────────────────────────────────

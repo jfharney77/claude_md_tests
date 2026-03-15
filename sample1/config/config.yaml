@@ -1,0 +1,15 @@
+llm:
+  provider: "ollama"           # "ollama" or "openai"
+
+  ollama:
+    model: "qwen2.5:latest"
+    temperature: 0
+    base_url: "http://localhost:11434"
+
+  openai:
+    model: "gpt-4o-mini"
+    temperature: 0
+
+agent:
+  verbose: true
+  recursion_limit: 25

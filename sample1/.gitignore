@@ -1,0 +1,11 @@
+# Environment / secrets
+.env
+
+# uv / Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
